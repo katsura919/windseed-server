@@ -1,0 +1,24 @@
+{
+  "name": "windseed-server",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Rooms for the game Windseed: three friends, real time, with chat",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "node --watch src/main.ts",
+    "start": "node src/main.ts",
+    "check": "tsc",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/ws": "^8.18.2",
+    "typescript": "~7.0.2"
+  }
+}
